@@ -19,3 +19,11 @@
 - [Частые вопросы об Osminog Connect](https://osminog-project.github.io/osminog-connect/faq.html)
 
 [Практикум по Битрикс24](https://osminog-project.github.io/bitrix24-crm-guides/) · [Osminog Project](https://osminog-b24.ru/)
+
+
+## Сравнения и калькулятор расходов
+
+- [Osminog Connect, Wazzup, ChatApp или Umnico](https://osminog-project.github.io/osminog-connect/alternatives.html)
+- [Umnico или Osminog Connect для отдела продаж](https://osminog-project.github.io/osminog-connect/umnico-vs-connect.html)
+- [ChatApp или Osminog Connect для работы с клиентами](https://osminog-project.github.io/osminog-connect/chatapp-vs-connect.html)
+- [Wazzup или Osminog Connect для Битрикс24](https://osminog-project.github.io/osminog-connect/wazzup-vs-connect.html)
